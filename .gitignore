@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.log
+
+# Database files
+*.sqlite
+*.sqlite3
+backend/data/
+data/
+
+# OS files
+.DS_Store
